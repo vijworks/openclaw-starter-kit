@@ -1,0 +1,40 @@
+{
+  "families": [
+    {
+      "key": "example-app",
+      "match": {
+        "paths": ["/tmp/projects/my-app"],
+        "repoNames": ["my-app"]
+      },
+      "type": "vite-saas-app",
+      "product": "My App",
+      "notes": "Main SaaS application.",
+      "verification": ["lint", "typecheck", "build", "test"],
+      "previewAware": true
+    },
+    {
+      "key": "example-website",
+      "match": {
+        "paths": ["/tmp/projects/my-website"],
+        "repoNames": ["my-website"]
+      },
+      "type": "nextjs-marketing",
+      "product": "Marketing Website",
+      "notes": "Public-facing marketing site.",
+      "verification": ["lint", "typecheck", "build"],
+      "previewAware": true
+    },
+    {
+      "key": "workspace",
+      "match": {
+        "paths": ["/home/node/.openclaw/workspace"],
+        "repoNames": ["workspace"]
+      },
+      "type": "ops-workspace",
+      "product": "Agent Workspace",
+      "notes": "Agent scripts, docs, pipeline config.",
+      "verification": ["syntax"],
+      "previewAware": false
+    }
+  ]
+}

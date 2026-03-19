@@ -1,0 +1,37 @@
+{
+  "codex": {
+    "buildModel": "gpt-5.4"
+  },
+  "review": {
+    "primary": {
+      "provider": "anthropic-apikey",
+      "model": "claude-sonnet-4-6"
+    },
+    "fallbacks": [
+      {
+        "provider": "kimi-proxy",
+        "model": "kimi-k2-thinking-turbo"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-pro-preview"
+      }
+    ]
+  },
+  "qc": {
+    "primary": {
+      "provider": "anthropic-apikey",
+      "model": "claude-sonnet-4-6"
+    },
+    "fallbacks": [
+      {
+        "provider": "kimi-proxy",
+        "model": "kimi-k2-thinking-turbo"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.1-pro-preview"
+      }
+    ]
+  }
+}

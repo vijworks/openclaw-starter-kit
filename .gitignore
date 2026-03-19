@@ -1,0 +1,21 @@
+# Secrets - never commit
+*.env
+**/auth.json
+**/tokens.json
+**/credentials.json
+
+# Runtime
+.cody/logs/
+.cody/runs/
+.cody/state/
+.cody/projects/
+.cody/tasks/
+node_modules/
+.tools/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Memory daily files (optional - uncomment if you don't want these in git)
+# memory/????-??-??.md
