@@ -653,7 +653,7 @@ WORKDIR="${2:-/tmp/cody-work}"
 |------|---------|-----------|
 | `SOUL.md` | Agent personality & character | ✅ Per agent |
 | `IDENTITY.md` | Name, role, emoji | ✅ Per agent |
-| `USER.md` | About Vijay | ❌ Same for all |
+| `USER.md` | About your human | ❌ Same for all |
 | `AGENTS.md` | Operating playbook | ✅ Strip irrelevant sections |
 | `PRINCIPLES.md` | Decision framework | ❌ Same for all |
 | `MEMORY.md` | Long-term memory | ✅ Start fresh or seed relevant parts |
@@ -664,8 +664,8 @@ WORKDIR="${2:-/tmp/cody-work}"
 **SOUL.md:** Change name, role description, scope. Example for Flo:
 ```markdown
 ## Identity
-I'm Flo — AEO Engine's app development agent. I live in Slack and handle
-code investigations, bug fixes, and feature builds for app-aeoengine.
+I'm AppBot — your app development agent. I live in Slack and handle
+code investigations, bug fixes, and feature builds for your app.
 ```
 
 **AGENTS.md:** Remove sections the agent doesn't need:
@@ -726,7 +726,7 @@ Each agent should use a **unique container tag** to avoid cross-contaminating me
   "plugins": {
     "entries": {
       "openclaw-supermemory": {
-        "containerTag": "<agent-name>_vijay"
+        "containerTag": "<agent-name>_<your-name>"
       }
     }
   }
@@ -858,10 +858,10 @@ python3 -c "import json; json.load(open('/root/.openclaw-data/openclaw-home/open
 
 | Agent | VPS IP | Container | Channel | Scope |
 |-------|--------|-----------|---------|-------|
-| Jarvis | 46.225.171.134 | openclaw-openclaw-gateway-1 | WhatsApp + Telegram | Everything |
-| Flo | 65.21.145.116 | openclaw-flo | Slack | app-aeoengine only |
-| Atlas | 77.42.80.174 | openclaw-atlas | Telegram | GTM Engine |
-| Neo | 89.167.42.92 | openclaw-neo | Discord | Community |
+| Agent-1 | 1.2.3.4 | openclaw-agent1 | WhatsApp + Telegram | Everything |
+| Agent-2 | 5.6.7.8 | openclaw-agent2 | Slack | App development |
+| Agent-3 | 9.10.11.12 | openclaw-agent3 | Telegram | Project B |
+| Agent-4 | 13.14.15.16 | openclaw-agent4 | Discord | Community |
 
 ### SSH Access Pattern
 
